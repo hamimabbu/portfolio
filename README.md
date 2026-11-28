@@ -2,7 +2,7 @@
 
 Live site: https://hasibur-rahaman-hamim.vercel.app
 
-Source of the portfolio site of Hasibur Rahaman Hamim, a Computer Science student (cyber security major) at the University of Wollongong, looking for graduate software, IT support and systems roles.
+Source of the portfolio site of Hasibur Rahaman Hamim, a Computer Science student (cyber security major) at the University of Wollongong, looking for junior cyber security, graduate software, IT support and systems roles.
 
 The site is also one of my projects: the chat on the home page is a small assistant that answers questions about me from written facts, checks every answer before it is shown and says so when something is not there. It is listed on the site as Case 02, and it also lives in its own repository, https://github.com/hamimabbu/site-assistant, so anyone can reuse it for their own site.
 

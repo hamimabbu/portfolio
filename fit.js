@@ -58,7 +58,7 @@
       aliases: ["software developer", "software engineer", "developer", "software engineering", "software development", "programmer", "backend developer", "back end developer", "backend engineer", "back end engineer", "full stack developer", "full stack engineer", "web developer"],
       proof: "It is one of the roles he is looking for. The software work on the site is the capstone backend, LayerLens, the retail system and TalentMatch Pro. The capstone and LayerLens are tagged for backend developer.",
       asked: "A role he is looking for. The site shows no paid software job. The capstone and LayerLens are tagged for backend developer.",
-      projects: [1, 3, 6, 7], seen: ["graduate software, IT support and systems roles", "backend developer"],
+      projects: [1, 3, 6, 7], seen: ["junior cyber security, graduate software, IT support and systems roles", "backend developer"],
     },
     {
       id: "appsec", name: "Application security", status: "part", label: "related",
@@ -91,14 +91,14 @@
       aliases: ["graduate", "grad", "junior", "entry level", "new grad", "graduate role", "graduate roles", "graduate program", "graduate programme"],
       weak: ["graduate", "grad", "junior"],
       proof: "He graduates in December 2026 and is looking for graduate roles.",
-      projects: [], seen: ["graduate software, IT support and systems roles", "Dec 2026"],
+      projects: [], seen: ["junior cyber security, graduate software, IT support and systems roles", "Dec 2026"],
     },
     {
       id: "level-senior", name: "Senior level", status: "no", label: "stretch", group: true, terminalOnly: true,
       aliases: ["senior", "lead", "principal", "manager", "director", "head of", "architect", "mid level", "mid senior", "intermediate"],
       weak: ["senior", "lead", "principal", "manager", "director", "head of", "architect", "mid level", "mid senior", "intermediate"],
       proof: "He is a final-year student, so senior and mid-level roles are a stretch. He is looking for graduate roles.",
-      projects: [], seen: ["final-year", "graduate software, IT support and systems roles"],
+      projects: [], seen: ["final-year", "junior cyber security, graduate software, IT support and systems roles"],
     },
     {
       // found by the "3 years" pattern in check(), not by a word
@@ -575,14 +575,14 @@
     {
       id: "java", name: "Java", status: "yes",
       aliases: ["java", "java 21", "jdk"],
-      proof: "The online retail system is built in Java 21 with Spring Boot. That project is still in progress.",
-      projects: [7], seen: ["Java 21", "In progress, team of three"],
+      proof: "The online retail system is built in Java 21 with Spring Boot. The team finished it in October 2026.",
+      projects: [7], seen: ["Java 21", "Finished, team of three"],
     },
     {
       id: "spring-kafka", name: "Spring Boot and Kafka", status: "yes",
       aliases: ["spring", "spring boot", "kafka", "apache kafka", "microservices", "microservice", "event driven", "event driven architecture"],
       weak: ["spring"],
-      proof: "The retail system has four Spring Boot microservices connected through Kafka events. He owns the Product and Inventory services. It is still in progress.",
+      proof: "The retail system has four Spring Boot microservices connected through Kafka events. He owns the Product and Inventory services. The team finished it in October 2026.",
       projects: [7], seen: ["Four Spring Boot microservices connected through Kafka events", "Product and Inventory services"],
     },
     {
@@ -685,13 +685,13 @@
     {
       id: "junit", name: "JUnit", status: "yes",
       aliases: ["junit"],
-      proof: "JUnit is part of the retail system, which is still in progress.",
+      proof: "JUnit is part of the retail system, which the team finished in October 2026.",
       projects: [7], seen: ["JUnit"],
     },
     {
       id: "postman", name: "Postman", status: "yes",
       aliases: ["postman"],
-      proof: "He shares the Postman testing in the retail system, which is still in progress.",
+      proof: "He shares the Postman testing in the retail system, which the team finished in October 2026.",
       projects: [7], seen: ["Postman, JUnit and integration testing"],
     },
     {
@@ -703,8 +703,8 @@
     {
       id: "git", name: "Git and GitHub", status: "yes",
       aliases: ["git", "github", "version control", "source control"],
-      proof: "30+ commits of his own in the capstone team repository. The Active Directory lab, the ARP detector and LayerLens are public repositories on GitHub, and the ARP detector and LayerLens have GitHub Actions workflows.",
-      projects: [1, 3, 4, 5], seen: ["30+ commits", "github.com/hamimabbu/active-directory-home-lab", "github.com/hamimabbu/arp-poisoning-detector", "github.com/hamimabbu/layerlens"],
+      proof: "45 commits of his own in the capstone team repository. The Active Directory lab, the ARP detector and LayerLens are public repositories on GitHub, and the ARP detector and LayerLens have GitHub Actions workflows.",
+      projects: [1, 3, 4, 5], seen: ["45 commits", "github.com/hamimabbu/active-directory-home-lab", "github.com/hamimabbu/arp-poisoning-detector", "github.com/hamimabbu/layerlens"],
     },
     {
       id: "ml", name: "Machine learning", status: "yes",
@@ -746,10 +746,10 @@
     },
     {
       id: "frontend", name: "Front end and web development", status: "yes",
-      aliases: ["front end", "frontend", "front end development", "ui", "web development", "web dev", "full stack", "fullstack", "web application", "web applications", "web app", "web apps"],
+      aliases: ["front end", "frontend", "front end development", "ui", "web development", "web dev", "web application", "web applications", "web app", "web apps"],
       weak: ["ui", "web application", "web applications", "web app", "web apps"],
-      proof: "In TalentMatch Pro he worked across the full stack and connected the front end to the real API. React is part of the capstone stack, and LayerLens has a plain JavaScript front end.",
-      projects: [1, 3, 6], seen: ["full stack", "front end", "Plain JavaScript, HTML and CSS in the browser"],
+      proof: "React is part of the capstone stack, and LayerLens has a plain JavaScript front end.",
+      projects: [1, 3], seen: ["React", "Plain JavaScript, HTML and CSS in the browser"],
     },
     {
       id: "html-css", name: "HTML and CSS", status: "part",
@@ -760,8 +760,8 @@
     {
       id: "css-tools", name: "CSS frameworks", status: "no", group: true,
       aliases: ["sass", "tailwind", "bootstrap"],
-      near: "LayerLens uses plain HTML and CSS, and TalentMatch Pro has front-end work. No CSS framework is listed.",
-      projects: [3, 6], seen: ["Plain JavaScript, HTML and CSS in the browser", "front end"],
+      near: "LayerLens uses plain HTML and CSS, and the capstone uses React. No CSS framework is listed.",
+      projects: [3, 1], seen: ["Plain JavaScript, HTML and CSS in the browser", "React"],
     },
 
     // ---------- working with people ----------

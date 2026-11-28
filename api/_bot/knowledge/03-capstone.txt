@@ -4,6 +4,6 @@ asks: What did he build for the capstone? | Tell me about the upload scanner.
 follow: How does the ARP detector work? | What has he built in software? | Which tools and languages does he actually use?
 links: Case study | upload-scanner.html ; Team repository | https://github.com/Shakif-a/buscal-app ; His commits | https://github.com/Shakif-a/buscal-app/commits?author=hamimabbu
 ---
-Hamim built the file-upload security of a team capstone for Micromax Technology (Mar 2026 to present): a scanner that checks file signatures and inspects PDFs, ZIP archives, images and documents.
+Hamim built the file-upload security of a team capstone for Micromax Technology (Feb 2026 to Oct 2026): a scanner that checks file signatures and inspects PDFs, ZIP archives, images and documents.
 He also added upload rate limiting, an audit page for blocked files, real-time alerts and role-based permissions.
-Backend integration tests and Cypress tests cover it, and he has 30+ commits in the team repository. Stack: Node.js, Express, MongoDB, React, Socket.IO.
+Backend integration tests and Cypress tests cover it, and he has 45 commits in the team repository. Stack: Node.js, Express, MongoDB, React, Socket.IO.

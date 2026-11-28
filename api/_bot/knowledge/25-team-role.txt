@@ -6,5 +6,5 @@ follow: What did he build for the capstone? | What is the online retail system? 
 What the site says Hamim built in team projects:
 Capstone upload scanner: the file scanner, rate limiting, audit page, real-time alerts and role-based permissions.
 Online retail system (team of three): the Product and Inventory services, stock change events and low-stock alerts.
-TalentMatch Pro: full stack, and an 18-screen interactive prototype. Loan default prediction: model work and a 19-slide presentation.
+TalentMatch Pro: the backend commits and the integrations. Loan default prediction: model work and a 19-slide presentation.
 ARP detector: a six-person group assignment, and his copy adds a capture-file mode, a log option, a demo capture and unit tests.

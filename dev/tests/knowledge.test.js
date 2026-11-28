@@ -66,8 +66,8 @@ test("the page and the knowledge files agree on the facts", () => {
 test("key facts match between the terminal data and the knowledge files", () => {
   const all = kb.topics.map((t) => t.body.join(" ")).join(" ");
   const facts = [
-    "Wollongong", "30+ commits", "14 unit tests", "3 alerts", "86 end-to-end tests",
-    "14 backend unit tests", "18-screen", "19-slide", "marvel.local", "Java 21", "Micromax Technology",
+    "Wollongong", "45 commits", "14 unit tests", "3 alerts", "86 end-to-end tests",
+    "14 backend unit tests", "19-slide", "marvel.local", "Java 21", "Micromax Technology",
     "Windows Server 2022", "CSCI262", "CSCI318", "CSIT314", "CSCI316", "LayerLens", "62 automated tests",
   ];
   facts.forEach((fact) => {
@@ -198,7 +198,7 @@ test("the answers about his part, his code and what he prefers only say what the
 
   // the part he played in each team project comes from the project topics
   const team = body("team-role");
-  ["Product and Inventory services", "18-screen interactive prototype", "19-slide presentation", "role-based permissions"].forEach((fact) => {
+  ["Product and Inventory services", "backend commits and the integrations", "19-slide presentation", "role-based permissions"].forEach((fact) => {
     assert.ok(team.includes(fact), "team-role is missing: " + fact);
     assert.ok(kb.topics.some((t) => t.id !== "team-role" && t.body.join(" ").includes(fact)), fact + " is not in any project topic");
   });

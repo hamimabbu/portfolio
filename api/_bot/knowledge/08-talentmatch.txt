@@ -4,4 +4,4 @@ asks: What is TalentMatch Pro? | Tell me about the recruitment platform.
 follow: What is the loan default project? | What has he built in software? | Which tools and languages does he actually use?
 ---
 TalentMatch Pro is a CSIT314 recruitment platform built by a team (Mar to Jun 2026, finished, code not public): Node.js, Express, SQLite, JWT login and role-based access.
-Hamim worked across the full stack and built an 18-screen interactive prototype. 86 end-to-end tests and 14 backend unit tests pass.
+Hamim's part was the backend commits and the integrations. 86 end-to-end tests and 14 backend unit tests pass.

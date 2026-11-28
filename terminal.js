@@ -537,7 +537,7 @@
     ["education", ["still learning", "currently learning", "what are you learning", "what is he learning", "education", "degree", "university", "uni", "uow", "study", "studies", "studying", "student", "graduating", "graduation", "certificate", "certificates", "certification", "cert", "pnpt", "google", "course", "courses", "subjects", "qualification", "qualifications", "school"]],
     ["location", ["relocate", "relocating", "relocation", "live", "based", "located", "sydney", "work in wollongong", "work from home", "work remotely", "remote", "remotely", "hybrid", "commute"]],
     ["whoami", ["whoami", "who", "available", "availability", "looking", "seeking", "open", "target", "interested", "start", "soc", "pentest", "analyst"]],
-    ["work", ["work", "working", "worked", "job", "jobs", "experience", "employer", "employment", "coles", "petroleum", "harvest", "career", "history"]],
+    ["work", ["work", "working", "worked", "job", "jobs", "experience", "employer", "employment", "coles", "career", "history"]],
     ["location", ["where", "location", "city", "wollongong"]],
     ["about", ["about", "yourself", "name", "intro", "introduce", "introduction", "background", "bio", "summary", "tell", "describe", "what do you do", "what are you"]],
     ["help", ["help", "commands", "command", "options", "menu", "what can you do", "how to use"]],

@@ -822,8 +822,8 @@
       id: "customer-service", name: "Customer service", status: "no", group: true,
       aliases: ["customer service", "customer support", "customer facing", "retail experience", "front line", "hospitality", "customer", "customers"],
       weak: ["front line", "hospitality", "customer", "customers"],
-      near: "He works part-time as a team member at Coles Group and worked at United Petroleum. The site does not describe the duties.",
-      projects: [], seen: ["Coles Group", "United Petroleum"],
+      near: "He works part-time as a team member at Coles Group. The site does not describe the duties.",
+      projects: [], seen: ["Coles Group"],
     },
     {
       id: "user-management", name: "User account management", status: "part",
